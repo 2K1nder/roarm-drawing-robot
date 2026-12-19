@@ -47,6 +47,6 @@ The shorter path has more separate strokes. Extra pen lifts can offset some of t
 
 ## Project team
 
-**Arsen Yerzhan · Bekzat Kairbulatov · Alinur Moldagaliyev**
+**Bekzat Kairbulatov**
 
 The figures, [setup photo](media/robot.jpg) and video come from our Industrial Robot Operations project at KBTU.
